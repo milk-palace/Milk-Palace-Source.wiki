@@ -39,17 +39,17 @@ The $pdo variable becomes a global database handler available to any file that i
 
 Including the Connection File
 
-To use the connection in another PHP file:
+**To use the connection in another PHP file:**
 
-require_once "db.php";
+require_once "config.php";
 
 This ensures the database connection is initialized and the $pdo object becomes accessible.
 
 **Running Queries**
 
-SELECT Example
+_SELECT Example_
 
-require_once "db.php";
+require_once "config.php";
 
 $stmt = $pdo->prepare("SELECT * FROM users");
 $stmt->execute();
@@ -58,7 +58,7 @@ $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 // $users now contains an array of rows
 
-INSERT Example
+**INSERT Example**
 
 require_once "config.php";
 
@@ -97,4 +97,4 @@ require_once "config.php";
 echo "Connection successful.";
 ?>
 
-If the database details are correct, the script will run without errors.
+If the database details are valid, the script will run without errors.
