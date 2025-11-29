@@ -1,0 +1,2 @@
+Welcome to the Milk-Palace-Source wiki!
+This contains all of Milk Palace's documentation. Here we will break down all of Milk Palace's code:3 Feel free to read and contribute to expanding our knowledge.
